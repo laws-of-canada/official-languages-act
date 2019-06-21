@@ -1,0 +1,7 @@
+## 70 · Delegation by Commissioner
+
+The Commissioner may authorize any person to exercise or perform, subject to such restrictions or limitations as the Commissioner may specify, any of the powers, duties or functions of the Commissioner under this or any other Act of Parliament except
+
+(a) the power to delegate under this section; and
+
+(b) the powers, duties or functions set out in sections 63, 65 to 69 and 78.

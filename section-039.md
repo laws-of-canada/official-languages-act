@@ -1,0 +1,15 @@
+## 39 · Commitment to equal opportunities and equitable participation
+
+(1) The Government of Canada is committed to ensuring that
+
+(a) English-speaking Canadians and French-speaking Canadians, without regard to their ethnic origin or first language learned, have equal opportunities to obtain employment and advancement in federal institutions; and
+
+(b) the composition of the work-force of federal institutions tends to reflect the presence of both the official language communities of Canada, taking into account the characteristics of individual institutions, including their mandates, the public they serve and their location.
+
+Employment opportunities
+
+(2) In carrying out the commitment of the Government of Canada under subsection (1), federal institutions shall ensure that employment opportunities are open to both English-speaking Canadians and French-speaking Canadians, taking due account of the purposes and provisions of Parts IV and V in relation to the appointment and advancement of officers and employees by those institutions and the determination of the terms and conditions of their employment.
+
+Merit principle
+
+(3) Nothing in this section shall be construed as abrogating or derogating from the principle of selection of personnel according to merit.

@@ -1,0 +1,15 @@
+## 49 · Appointment
+
+(1) The Governor in Council shall, by commission under the Great Seal, appoint a Commissioner of Official Languages for Canada after consultation with the leader of every recognized party in the Senate and House of Commons and approval of the appointment by resolution of the Senate and House of Commons.
+
+Tenure
+
+(2) Subject to this section, the Commissioner holds office during good behaviour for a term of seven years, but may be removed for cause by the Governor in Council at any time on address of the Senate and House of Commons.
+
+Further terms
+
+(3) The Commissioner, on the expiration of a first or any subsequent term of office, is eligible to be re-appointed for a further term not exceeding seven years.
+
+Interim appointment
+
+(4) In the event of the absence or incapacity of the Commissioner or if that office is vacant, the Governor in Council may appoint any qualified person to hold that office in the interim for a term not exceeding six months, and that person shall, while holding office, be paid the salary or other remuneration and expenses that may be fixed by the Governor in Council.

@@ -1,0 +1,3 @@
+## 12 · Instruments directed to the public
+
+All instruments directed to or intended for the notice of the public, purporting to be made or issued by or under the authority of a federal institution, shall be made or issued in both official languages.

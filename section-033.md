@@ -1,0 +1,3 @@
+## 33 · Regulations
+
+The Governor in Council may make any regulations that the Governor in Council considers necessary to foster actively communications with and services from offices or facilities of federal institutions — other than the Senate, House of Commons, Library of Parliament, office of the Senate Ethics Officer, office of the Conflict of Interest and Ethics Commissioner, Parliamentary Protective Service or office of the Parliamentary Budget Officer — in both official languages, if those communications and services are required under this Part to be provided in both official languages.

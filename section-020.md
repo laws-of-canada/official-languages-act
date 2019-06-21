@@ -1,0 +1,25 @@
+## 20 · Decisions, orders and judgments that must be made available simultaneously
+
+(1) Any final decision, order or judgment, including any reasons given therefor, issued by any federal court shall be made available simultaneously in both official languages where
+
+(a) the decision, order or judgment determines a question of law of general public interest or importance; or
+
+(b) the proceedings leading to its issuance were conducted in whole or in part in both official languages.
+
+Other decisions, orders and judgments
+
+(2) Where
+
+(a) any final decision, order or judgment issued by a federal court is not required by subsection (1) to be made available simultaneously in both official languages, or
+
+(b) the decision, order or judgment is required by paragraph (1)(a) to be made available simultaneously in both official languages but the court is of the opinion that to make the decision, order or judgment, including any reasons given therefor, available simultaneously in both official languages would occasion a delay prejudicial to the public interest or resulting in injustice or hardship to any party to the proceedings leading to its issuance,
+
+the decision, order or judgment, including any reasons given therefor, shall be issued in the first instance in one of the official languages and thereafter, at the earliest possible time, in the other official language, each version to be effective from the time the first version is effective.
+
+Oral rendition of decisions not affected
+
+(3) Nothing in subsection (1) or (2) shall be construed as prohibiting the oral rendition or delivery, in only one of the official languages, of any decision, order or judgment or any reasons given therefor.
+
+Decisions not invalidated
+
+(4) No decision, order or judgment issued by a federal court is invalid by reason only that it was not made or issued in both official languages.

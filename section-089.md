@@ -1,0 +1,3 @@
+## 89 · Section 126 of Criminal Code not applicable
+
+For greater certainty, it is hereby declared that section 126 of the Criminal Code does not apply to or in respect of any contravention or alleged contravention of any provision of this Act.

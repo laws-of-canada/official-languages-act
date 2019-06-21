@@ -1,0 +1,11 @@
+## 11 · Notices, advertisements and other matters that are published
+
+(1) A notice, advertisement or other matter that is required or authorized by or pursuant to an Act of Parliament to be published by or under the authority of a federal institution primarily for the information of members of the public shall,
+
+(a) wherever possible, be printed in one of the official languages in at least one publication in general circulation within each region where the matter applies that appears wholly or mainly in that language and in the other official language in at least one publication in general circulation within each region where the matter applies that appears wholly or mainly in that other language; and
+
+(b) where there is no publication in general circulation within a region where the matter applies that appears wholly or mainly in English or no such publication that appears wholly or mainly in French, be printed in both official languages in at least one publication in general circulation within that region.
+
+Equal prominence
+
+(2) Where a notice, advertisement or other matter is printed in one or more publications pursuant to subsection (1), it shall be given equal prominence in each official language.

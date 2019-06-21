@@ -1,0 +1,3 @@
+## 88 · Permanent review of Act, etc., by parliamentary committee
+
+The administration of this Act, any regulations and directives made under this Act and the reports of the Commissioner, the President of the Treasury Board and the Minister of Canadian Heritage made under this Act shall be reviewed on a permanent basis by such committee of the Senate, of the House of Commons or of both Houses of Parliament as may be designated or established for that purpose.

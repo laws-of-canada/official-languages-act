@@ -1,0 +1,3 @@
+## 92 · References in Acts of Parliament to the “official languages”
+
+In every Act of Parliament, a reference to the “official languages” or the “official languages of Canada” shall be construed as a reference to the languages declared by subsection 16(1) of the Canadian Charter of Rights and Freedoms to be the official languages of Canada.

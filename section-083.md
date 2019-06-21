@@ -1,0 +1,7 @@
+## 83 · Rights relating to other languages
+
+(1) Nothing in this Act abrogates or derogates from any legal or customary right acquired or enjoyed either before or after the coming into force of this Act with respect to any language that is not English or French.
+
+Preservation and enhancement of other languages
+
+(2) Nothing in this Act shall be interpreted in a manner that is inconsistent with the preservation and enhancement of languages other than English or French.

@@ -1,0 +1,3 @@
+## 55 · Duties and functions
+
+The Commissioner shall carry out such duties and functions as are assigned to the Commissioner by this Act or any other Act of Parliament, and may carry out or engage in such other related assignments or activities as may be authorized by the Governor in Council.

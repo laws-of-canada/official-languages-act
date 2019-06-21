@@ -1,0 +1,3 @@
+## 13 · Both versions simultaneous and equally authoritative
+
+Any journal, record, Act of Parliament, instrument, document, rule, order, regulation, treaty, convention, agreement, notice, advertisement or other matter referred to in this Part that is made, enacted, printed, published or tabled in both official languages shall be made, enacted, printed, published or tabled simultaneously in both languages, and both language versions are equally authoritative.

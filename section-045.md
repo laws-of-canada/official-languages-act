@@ -1,0 +1,3 @@
+## 45 · Consultation and negotiation with the provinces
+
+Any minister of the Crown designated by the Governor in Council may consult and may negotiate agreements with the provincial governments to ensure, to the greatest practical extent but subject to Part IV, that the provision of federal, provincial, municipal and education services in both official languages is coordinated and that regard is had to the needs of the recipients of those services.

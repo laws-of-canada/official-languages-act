@@ -1,0 +1,7 @@
+## 60 · Investigation to be conducted in private
+
+(1) Every investigation by the Commissioner under this Act shall be conducted in private.
+
+Opportunity to answer allegations and criticisms
+
+(2) It is not necessary for the Commissioner to hold any hearing and no person is entitled as of right to be heard by the Commissioner, but if at any time during the course of an investigation it appears to the Commissioner that there may be sufficient grounds to make a report or recommendation that may adversely affect any individual or any federal institution, the Commissioner shall, before completing the investigation, take every reasonable measure to give to that individual or institution a full and ample opportunity to answer any adverse allegation or criticism, and to be assisted or represented by counsel for that purpose.

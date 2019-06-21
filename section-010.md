@@ -1,0 +1,23 @@
+## 10 · International treaties
+
+(1) The Government of Canada shall take all possible measures to ensure that any treaty or convention between Canada and one or more other states is authenticated in both official languages.
+
+Federal-provincial agreements
+
+(2) The Government of Canada has the duty to ensure that the following classes of agreements between Canada and one or more provinces are made in both official languages and that both versions are equally authoritative:
+
+(a) agreements that require the authorization of Parliament or the Governor in Council to be effective;
+
+(b) agreements entered into with one or more provinces where English and French are declared to be the official languages of any of those provinces or where any of those provinces requests that the agreement be made in English and French; and
+
+(c) agreements entered into with two or more provinces where the governments of those provinces do not use the same official language.
+
+Regulations
+
+(3) The Governor in Council may make regulations prescribing the circumstances in which any class, specified in the regulations, of agreements that are made between Canada and one or more other states or between Canada and one or more provinces
+
+(a) must be made in both official languages;
+
+(b) must be made available in both official languages at the time of signing or publication; or
+
+(c) must, on request, be translated.

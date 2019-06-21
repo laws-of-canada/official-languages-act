@@ -1,0 +1,7 @@
+## 61 · Procedure
+
+(1) Subject to this Act, the Commissioner may determine the procedure to be followed in carrying out any investigation under this Act.
+
+Receiving and obtaining of information by officer designated
+
+(2) The Commissioner may direct that information relating to any investigation under this Act be received or obtained, in whole or in part, by any officer of the office of the Commissioner appointed under section 51 and that officer shall, subject to such restrictions or limitations as the Commissioner may specify, have all the powers and duties of the Commissioner under this Act in relation to the receiving or obtaining of that information.

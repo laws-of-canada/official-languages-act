@@ -1,0 +1,3 @@
+## 29 · Signs identifying offices
+
+Where a federal institution identifies any of its offices or facilities with signs, each sign shall include both official languages or be placed together with a similar sign of equal prominence in the other official language.

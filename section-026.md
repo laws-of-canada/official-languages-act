@@ -1,0 +1,3 @@
+## 26 · Regulatory activities relating to health, safety and security of public
+
+Every federal institution that regulates persons or organizations with respect to any of their activities that relate to the health, safety or security of members of the public has the duty to ensure, through its regulation of those persons or organizations, wherever it is reasonable to do so in the circumstances, that members of the public can communicate with and obtain available services from those persons or organizations in relation to those activities in both official languages.

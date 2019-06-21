@@ -1,0 +1,3 @@
+## 30 · Manner of communicating
+
+Subject to Part II, where a federal institution is engaged in communications with members of the public in both official languages as required in this Part, it shall communicate by using such media of communication as will reach members of the public in the official language of their choice in an effective and efficient manner that is consistent with the purposes of this Act.

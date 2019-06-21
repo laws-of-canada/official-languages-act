@@ -1,0 +1,33 @@
+## 58 · Investigation of complaints
+
+(1) Subject to this Act, the Commissioner shall investigate any complaint made to the Commissioner arising from any act or omission to the effect that, in any particular instance or case,
+
+(a) the status of an official language was not or is not being recognized,
+
+(b) any provision of any Act of Parliament or regulation relating to the status or use of the official languages was not or is not being complied with, or
+
+(c) the spirit and intent of this Act was not or is not being complied with
+
+in the administration of the affairs of any federal institution.
+
+Who may make complaint
+
+(2) A complaint may be made to the Commissioner by any person or group of persons, whether or not they speak, or represent a group speaking, the official language the status or use of which is at issue.
+
+Discontinuance of investigation
+
+(3) If in the course of investigating any complaint it appears to the Commissioner that, having regard to all the circumstances of the case, any further investigation is unnecessary, the Commissioner may refuse to investigate the matter further.
+
+Right of Commissioner to refuse or cease investigation
+
+(4) The Commissioner may refuse to investigate or cease to investigate any complaint if in the opinion of the Commissioner
+
+(a) the subject-matter of the complaint is trivial;
+
+(b) the complaint is frivolous or vexatious or is not made in good faith; or
+
+(c) the subject-matter of the complaint does not involve a contravention or failure to comply with the spirit and intent of this Act, or does not for any other reason come within the authority of the Commissioner under this Act.
+
+Complainant to be notified
+
+(5) Where the Commissioner decides to refuse to investigate or cease to investigate any complaint, the Commissioner shall inform the complainant of that decision and shall give the reasons therefor.

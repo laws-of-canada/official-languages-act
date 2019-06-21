@@ -1,0 +1,3 @@
+## 66 · Annual report
+
+The Commissioner shall, within such time as is reasonably practicable after the termination of each year, prepare and submit to Parliament a report relating to the conduct of his office and the discharge of his duties under this Act during the preceding year including his recommendations, if any, for proposed changes to this Act that the Commissioner deems necessary or desirable in order that effect may be given to it according to its spirit and intent.

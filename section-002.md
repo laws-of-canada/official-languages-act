@@ -1,0 +1,9 @@
+## 2 · Purpose
+
+The purpose of this Act is to
+
+(a) ensure respect for English and French as the official languages of Canada and ensure equality of status and equal rights and privileges as to their use in all federal institutions, in particular with respect to their use in parliamentary proceedings, in legislative and other instruments, in the administration of justice, in communicating with or providing services to the public and in carrying out the work of federal institutions;
+
+(b) support the development of English and French linguistic minority communities and generally advance the equality of status and use of the English and French languages within Canadian society; and
+
+(c) set out the powers, duties and functions of federal institutions with respect to the official languages of Canada.

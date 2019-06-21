@@ -1,0 +1,7 @@
+## 85 · Draft of proposed regulation to be tabled
+
+(1) The President of the Treasury Board, or such other minister of the Crown as may be designated by the Governor in Council, shall, where the Governor in Council proposes to make any regulation under this Act, lay a draft of the proposed regulation before the House of Commons at least thirty days before a copy of that regulation is published in the Canada Gazette under section 86.
+
+Calculation of thirty day period
+
+(2) In calculating the thirty day period referred to in subsection (1), there shall not be counted any day on which the House of Commons does not sit.

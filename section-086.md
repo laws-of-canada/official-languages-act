@@ -1,0 +1,11 @@
+## 86 · Publication of proposed regulation
+
+(1) Subject to subsection (2), a copy of each regulation that the Governor in Council proposes to make under this Act shall be published in the Canada Gazette at least thirty days before the proposed effective date thereof, and a reasonable opportunity shall be afforded to interested persons to make representations to the President of the Treasury Board with respect thereto.
+
+Exception
+
+(2) No proposed regulation need be published under subsection (1) if it has previously been published pursuant to that subsection, whether or not it has been amended as a result of representations made pursuant to that subsection.
+
+Calculation of thirty day period
+
+(3) In calculating the thirty day period referred to in subsection (1), there shall not be counted any day on which neither House of Parliament sits.
