@@ -1,6 +1,6 @@
 ## 49 · Appointment
 
-(1) The Governor in Council shall, by commission under the Great Seal, appoint a Commissioner of Official Languages for Canada after consultation with the leader of every recognized party in the Senate and House of Commons and approval of the appointment by resolution of the Senate and House of Commons.
+(1) The Governor in Council shall, by commission under the Great Seal, appoint a Commissioner of Official Languages for Canada after consultation with the Leader of the Government in the Senate or Government Representative in the Senate, the Leader of the Opposition in the Senate, the Leader or Facilitator of every other recognized party or parliamentary group in the Senate and the leader of every recognized party in the House of Commons and approval of the appointment by resolution of the Senate and House of Commons.
 
 Tenure
 
