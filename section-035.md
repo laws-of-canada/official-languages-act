@@ -2,7 +2,7 @@
 
 (1) Every federal institution has the duty to ensure that
 
-(a) within the National Capital Region and in any part or region of Canada, or in any place outside Canada, that is prescribed, work environments of the institution are conducive to the effective use of both official languages and accommodate the use of either official language by its officers and employees; and
+(a) within the National Capital Region and in any part or region of Canada, or in any place outside Canada, that is prescribed, work environments of the institution are conducive to the effective use of both official languages and accommodate the use of either official language by its employees; and
 
 (b) in all parts or regions of Canada not prescribed for the purpose of paragraph (a), the treatment of both official languages in the work environments of the institution in parts or regions of Canada where one official language predominates is reasonably comparable to the treatment of both official languages in the work environments of the institution in parts or regions of Canada where the other official language predominates.
 

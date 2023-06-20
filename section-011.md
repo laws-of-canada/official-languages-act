@@ -1,10 +1,14 @@
-## 11 · Notices, advertisements and other matters that are published
+## 11 · Notices, advertisements and other published matters
 
-(1) A notice, advertisement or other matter that is required or authorized by or pursuant to an Act of Parliament to be published by or under the authority of a federal institution primarily for the information of members of the public shall,
+(1) A notice, advertisement or other matter that is required or authorized by or under an Act of Parliament to be published by or under the authority of a federal institution primarily for the information of members of the public shall,
 
-(a) wherever possible, be printed in one of the official languages in at least one publication in general circulation within each region where the matter applies that appears wholly or mainly in that language and in the other official language in at least one publication in general circulation within each region where the matter applies that appears wholly or mainly in that other language; and
+(a) wherever possible, appear in publications in general circulation within each region where the matter applies, with the English version appearing in at least one publication that is mainly in English and the French version appearing in at least one publication that is mainly in French or those two versions appearing in at least one publication that appears equally in English and French; and
 
-(b) where there is no publication in general circulation within a region where the matter applies that appears wholly or mainly in English or no such publication that appears wholly or mainly in French, be printed in both official languages in at least one publication in general circulation within that region.
+(b) if there is no publication in general circulation within a region where the matter applies that is mainly in English or mainly in French and no publication in general circulation within that region that appears equally in English and French, appear in both official languages in at least one publication in general circulation within that region.
+
+Publications in electronic form
+
+(1.1) For greater certainty, a publication referred to in subsection (1) includes a publication in an electronic form.
 
 Equal prominence
 

@@ -1,0 +1,7 @@
+## 16.2 · Application for appointment
+
+(1) A person who submits an application for appointment as a judge of a superior court shall indicate their skill level in both official languages.
+
+Evaluation
+
+(2) The Office of the Commissioner for Federal Judicial Affairs shall evaluate, in respect of every candidate who indicated that they have skills in both official languages, the candidate’s ability to speak and understand clearly both official languages.

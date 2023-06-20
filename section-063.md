@@ -4,7 +4,7 @@
 
 (a) the act or omission that was the subject of the investigation should be referred to any federal institution concerned for consideration and action if necessary,
 
-(b) any Act or regulations thereunder, or any directive of the Governor in Council or the Treasury Board, should be reconsidered or any practice that leads or is likely to lead to a contravention of this Act should be altered or discontinued, or
+(b) any Act or regulations, or any policy or directive of the Governor in Council or the Treasury Board, should be reconsidered or any practice that leads or is likely to lead to a contravention of this Act should be altered or discontinued, or
 
 (c) any other action should be taken,
 

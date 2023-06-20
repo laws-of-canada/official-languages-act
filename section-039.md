@@ -8,7 +8,7 @@
 
 Employment opportunities
 
-(2) In carrying out the commitment of the Government of Canada under subsection (1), federal institutions shall ensure that employment opportunities are open to both English-speaking Canadians and French-speaking Canadians, taking due account of the purposes and provisions of Parts IV and V in relation to the appointment and advancement of officers and employees by those institutions and the determination of the terms and conditions of their employment.
+(2) In carrying out the commitment of the Government of Canada under subsection (1), federal institutions shall ensure that employment opportunities are open to both English-speaking Canadians and French-speaking Canadians, taking into account the purposes and provisions of this Act.
 
 Merit principle
 

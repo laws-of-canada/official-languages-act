@@ -8,10 +8,18 @@
 
 (c) with leave of the Court, appear as a party to any proceedings under this Part.
 
+Exception
+
+(1.1) Despite paragraph (1)(a), if the Commissioner makes an order under subsection 64.5(1), the Commissioner
+
+(a) is not permitted to make an application under paragraph (1)(a) in respect of any matter that is the subject of the order; and
+
+(b) shall withdraw any applications that were made under paragraph (1)(a) in respect of any matter that is the subject of the order.
+
 Complainant may appear as party
 
 (2) Where the Commissioner makes an application under paragraph (1)(a), the complainant may appear as a party to any proceedings resulting from the application.
 
 Capacity to intervene
 
-(3) Nothing in this section abrogates or derogates from the capacity of the Commissioner to seek leave to intervene in any adjudicative proceedings relating to the status or use of English or French.
+(3) Nothing in this section abrogates or derogates from the capacity of the Commissioner to seek leave to intervene in any judicial proceedings relating to the status or use of English or French.

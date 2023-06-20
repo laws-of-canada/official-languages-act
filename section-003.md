@@ -2,7 +2,17 @@
 
 (1) In this Act,
 
+business day means a day other than
+
+(a) a Saturday;
+
+(b) a Sunday or other holiday; and
+
+(c) a day that falls during the seasonal recess, as defined in section 2 of the Federal Courts Rules; (jour ouvrable)
+
 Commissioner means the Commissioner of Official Languages for Canada appointed under section 49; (commissaire)
+
+communication means any form of communication, including oral, written, electronic, virtual or other communications; (communication)
 
 Crown corporation means
 
@@ -42,7 +52,13 @@ but does not include
 
 (j) any Indian band, band council or other body established to perform a governmental function in relation to an Indian band or other group of aboriginal people; (institutions fédérales)
 
-National Capital Region means the National Capital Region described in the schedule to the National Capital Act. (région de la capitale nationale)
+National Capital Region means the National Capital Region described in the schedule to the National Capital Act; (région de la capitale nationale)
+
+publication means any form of publication, regardless of the medium, including printed, electronic, virtual or other publications; (publication)
+
+restoration means, in relation to the demographic weight of French linguistic minority communities, a return of the demographic weight of all members of those communities whose first official language spoken is French to the level it had at the time of the census of population of Canada taken by Statistics Canada in 1971, namely, 6.1% of the population outside Quebec; (rétablissement)
+
+service means any form of service provided or made available, including oral, written, electronic, virtual or other services. (service)
 
 Definition of federal court
 

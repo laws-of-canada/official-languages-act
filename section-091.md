@@ -1,3 +1,3 @@
 ## 91 · Staffing generally
 
-Nothing in Part IV or V authorizes the application of official language requirements to a particular staffing action unless those requirements are objectively required to perform the functions for which the staffing action is undertaken.
+Nothing in this Act authorizes the application of official language requirements to a particular staffing action unless those requirements are objectively required to perform the functions for which the staffing action is undertaken.

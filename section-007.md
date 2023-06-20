@@ -1,14 +1,12 @@
 ## 7 · Legislative instruments
 
-(1) Any instrument made in the execution of a legislative power conferred by or under an Act of Parliament that
+(1) An instrument shall be made in both official languages and, if printed and published, shall be printed and published in both official languages, if it is made in the execution of a legislative power conferred by or under an Act of Parliament and
 
-(a) is made by, or with the approval of, the Governor in Council or one or more ministers of the Crown,
+(a) is made by, or with the approval of, the Governor in Council or one or more ministers of the Crown;
 
-(b) is required by or pursuant to an Act of Parliament to be published in the Canada Gazette, or
+(b) is required by or under an Act of Parliament to be published in the Canada Gazette; or
 
-(c) is of a public and general nature
-
-shall be made in both official languages and, if printed and published, shall be printed and published in both official languages.
+(c) is of a public and general nature.
 
 Instruments under prerogative or other executive power
 
@@ -16,10 +14,8 @@ Instruments under prerogative or other executive power
 
 Exceptions
 
-(3) Subsection (1) does not apply to
+(3) Subsection (1) does not, by reason only that the ordinance, by-law, law or other instrument is of a public and general nature, apply to
 
 (a) a law made by the Legislature of Yukon, of the Northwest Territories or for Nunavut, or any instrument made under any such law, or
 
-(b) a by-law, law or other instrument of an Indian band, band council or other body established to perform a governmental function in relation to an Indian band or other group of aboriginal people,
-
-by reason only that the ordinance, by-law, law or other instrument is of a public and general nature.
+(b) a by-law, law or other instrument of an Indian band, band council or other body established to perform a governmental function in relation to an Indian band or other group of aboriginal people.

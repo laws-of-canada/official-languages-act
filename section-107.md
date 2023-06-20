@@ -1,3 +1,3 @@
-## 107 · Commissioner remains in office
+## 107 · Persons appointed remain in office
 
-The person holding office as Commissioner on the coming into force of Part IX shall continue in office as Commissioner and shall be deemed to have been appointed under this Act but to have been appointed at the time he was appointed under the Official Languages Act, being chapter O-2 of the Revised Statutes of Canada, 1970.
+The persons holding the positions referred to in subsection 34(2) immediately before the coming into force of that provision shall continue in office.

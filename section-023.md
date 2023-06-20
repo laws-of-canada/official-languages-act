@@ -1,6 +1,6 @@
 ## 23 · Travelling public
 
-(1) For greater certainty, every federal institution that provides services or makes them available to the travelling public has the duty to ensure that any member of the travelling public can communicate with and obtain those services in either official language from any office or facility of the institution in Canada or elsewhere where there is significant demand for those services in that language.
+(1) For greater certainty, in addition to the duty set out in section 22, every federal institution that provides services or makes them available to the travelling public has the duty to ensure that any member of the travelling public can communicate with and obtain those services in either official language from any office or facility of the institution in Canada or elsewhere where there is significant demand for those services in that language.
 
 Services provided pursuant to a contract
 
