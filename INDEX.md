@@ -72,6 +72,7 @@
 - [42.1 · Recognition — Canadian Broadcasting Corporation](section-042.1.md)
 - [43 · Special mandate of Minister of Canadian Heritage](section-043.md)
 - [44 · Annual report to Parliament](section-044.md)
+- [44.1 · Policy on francophone immigration](section-044.1.md)
 - [45 · Consultation and negotiation — provinces and territories](section-045.md)
 - [45.1 · Cooperation — provinces and territories](section-045.1.md)
 - [PART VIII · Responsibilities and Duties of Treasury Board in Relation to the Official Languages of Canada](other/heading-384444.md)
