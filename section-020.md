@@ -2,19 +2,19 @@
 
 (1) Any final decision, order or judgment, including any reasons given therefor, issued by any federal court shall be made available simultaneously in both official languages where
 
-(a) the decision, order or judgment determines a question of law of general public interest or importance; or
+(a) the decision, order or judgment determines a question of law of general public interest or importance;
+
+(a.1) the decision, order or judgment has precedential value; or
 
 (b) the proceedings leading to its issuance were conducted in whole or in part in both official languages.
 
-Other decisions, orders and judgments
+Decisions, orders and judgments available in both official languages at different times
 
-(2) Where
+(2) A decision, order or judgment issued by a federal court, including any reasons given for it, shall be issued first in one of the official languages and then, at the earliest possible time, in the other official language, with each version to be effective from the time the first version is effective, if
 
-(a) any final decision, order or judgment issued by a federal court is not required by subsection (1) to be made available simultaneously in both official languages, or
+(a) it is a final decision, order or judgment that is not required under subsection (1) to be made available simultaneously in both official languages; or
 
-(b) the decision, order or judgment is required by paragraph (1)(a) to be made available simultaneously in both official languages but the court is of the opinion that to make the decision, order or judgment, including any reasons given therefor, available simultaneously in both official languages would occasion a delay prejudicial to the public interest or resulting in injustice or hardship to any party to the proceedings leading to its issuance,
-
-the decision, order or judgment, including any reasons given therefor, shall be issued in the first instance in one of the official languages and thereafter, at the earliest possible time, in the other official language, each version to be effective from the time the first version is effective.
+(b) the decision, order or judgment is required to be made available simultaneously in both official languages under paragraph (1)(a) or (a.1) but the court is of the opinion that to make the decision, order or judgment, including any reasons given for it, available simultaneously in both official languages would occasion a delay prejudicial to the public interest or resulting in injustice or hardship to any party to the proceedings leading to its issuance.
 
 Oral rendition of decisions not affected
 
