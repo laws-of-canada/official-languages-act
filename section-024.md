@@ -30,6 +30,8 @@ Idem
 
 (d) the Office of the Information Commissioner;
 
-(e) the Office of the Privacy Commissioner; and
+(e) the Office of the Privacy Commissioner;
+
+(e.1) the Office of the Commissioner for Modern Treaty Implementation; and
 
 (f) the Office of the Commissioner of Lobbying.
